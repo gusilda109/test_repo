@@ -29,3 +29,26 @@ TEST(CandleBodyContains, DojiCandle)
     EXPECT_FALSE(c.body_contains(15.01));
 }
 
+TEST(CandleContains, PriceInsideRange)
+{
+    Candle c{10.0, 25.0, 5.0, 20.0};
+    EXPECT_TRUE(c.contains(15.0));
+    EXPECT_TRUE(c.contains(5.0));
+    EXPECT_TRUE(c.contains(25.0));
+}
+
+TEST(CandleContains, PriceOutsideRange)
+{
+    Candle c{10.0, 25.0, 5.0, 20.0};
+    EXPECT_FALSE(c.contains(4.99));
+    EXPECT_FALSE(c.contains(25.01));
+    EXPECT_FALSE(c.contains(0.0));
+}
+
+TEST(CandleContains, FlatCandle)
+{
+    Candle c{15.0, 15.0, 15.0, 15.0};
+    EXPECT_TRUE(c.contains(15.0));
+    EXPECT_FALSE(c.contains(14.99));
+    EXPECT_FALSE(c.contains(15.01));
+}
