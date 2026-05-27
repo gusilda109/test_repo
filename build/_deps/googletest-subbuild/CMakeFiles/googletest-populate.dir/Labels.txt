@@ -1,0 +1,14 @@
+# Target labels
+ googletest-populate
+# Source files and their labels
+/Users/maksimerchenko/Documents/test-repo/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate
+/Users/maksimerchenko/Documents/test-repo/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.rule
+/Users/maksimerchenko/Documents/test-repo/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete.rule
+/Users/maksimerchenko/Documents/test-repo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build.rule
+/Users/maksimerchenko/Documents/test-repo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure.rule
+/Users/maksimerchenko/Documents/test-repo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download.rule
+/Users/maksimerchenko/Documents/test-repo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install.rule
+/Users/maksimerchenko/Documents/test-repo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir.rule
+/Users/maksimerchenko/Documents/test-repo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch.rule
+/Users/maksimerchenko/Documents/test-repo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test.rule
+/Users/maksimerchenko/Documents/test-repo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update.rule

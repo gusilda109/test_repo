@@ -1,0 +1,5 @@
+if(EXISTS "/Users/maksimerchenko/Documents/test-repo/build/testproj[1]_tests.cmake")
+  include("/Users/maksimerchenko/Documents/test-repo/build/testproj[1]_tests.cmake")
+else()
+  add_test(testproj_NOT_BUILT testproj_NOT_BUILT)
+endif()
