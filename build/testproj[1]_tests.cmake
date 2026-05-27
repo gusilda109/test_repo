@@ -1,1 +1,0 @@
-set(  testproj_TESTS)
