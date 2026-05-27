@@ -106,3 +106,21 @@ TEST(CandleIsRed, DojiCandle)
     Candle c{15.0, 20.0, 10.0, 15.0};
     EXPECT_FALSE(c.is_red());
 }
+
+TEST(CandleIsGreen, GreenCandle)
+{
+    Candle c{10.0, 25.0, 5.0, 20.0};
+    EXPECT_TRUE(c.is_green());
+}
+
+TEST(CandleIsGreen, RedCandle)
+{
+    Candle c{20.0, 25.0, 5.0, 10.0};
+    EXPECT_FALSE(c.is_green());
+}
+
+TEST(CandleIsGreen, DojiCandle)
+{
+    Candle c{15.0, 20.0, 10.0, 15.0};
+    EXPECT_FALSE(c.is_green());
+}
