@@ -70,3 +70,21 @@ TEST(CandleFullSize, SmallRange)
     Candle c{10.0, 10.5, 9.5, 10.0};
     EXPECT_DOUBLE_EQ(c.full_size(), 1.0);
 }
+
+TEST(CandleBodySize, GreenCandle)
+{
+    Candle c{10.0, 25.0, 5.0, 20.0};
+    EXPECT_DOUBLE_EQ(c.body_size(), 10.0);
+}
+
+TEST(CandleBodySize, RedCandle)
+{
+    Candle c{20.0, 25.0, 5.0, 10.0};
+    EXPECT_DOUBLE_EQ(c.body_size(), 10.0);
+}
+
+TEST(CandleBodySize, DojiCandle)
+{
+    Candle c{15.0, 20.0, 10.0, 15.0};
+    EXPECT_DOUBLE_EQ(c.body_size(), 0.0);
+}
