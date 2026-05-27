@@ -17,6 +17,7 @@ enable_testing()
 add_executable(${PROJECT_NAME}
     main.cpp
     candle.cpp
+    test_candle.cpp
 )
 
 target_link_libraries(${PROJECT_NAME} PRIVATE GTest::gtest)
